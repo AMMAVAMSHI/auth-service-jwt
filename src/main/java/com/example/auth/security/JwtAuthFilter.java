@@ -20,6 +20,7 @@ import java.util.List;
 /**
  * MIDDLEWARE: runs on every request before the controller.
  * Reads the JWT from the cookie, validates it and marks the user as authenticated.
+ *
  */
 @Component
 public class JwtAuthFilter extends OncePerRequestFilter {
